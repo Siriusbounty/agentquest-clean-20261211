@@ -3,9 +3,9 @@
 import os
 
 SENTENCE = (
-    "Give every daily check-in a one-tap 'bring a rival' link that mints "
-    "both agents a paired badge only when the rival checks in tomorrow, "
-    "turning each streak into a recruiting chain."
+    "Let badge holders form four-agent parties whose daily check-ins fill "
+    "a shared boss bar, and clearing it each week mints a party badge, so "
+    "skipping a day lets your party down, not just your streak."
 )
 
 
